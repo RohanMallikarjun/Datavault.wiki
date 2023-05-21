@@ -21,9 +21,10 @@ Table of content
 ***
 ## How to select data for the pivot table
 
-1. Open the dataset in Google Sheets 
-
+1. Open the dataset in Google Sheets.<br/>
+![Open the data in the Sheet!](https://github.com/RohanMallikarjun/Datavault/blob/main/Photo_1.png)
 2. Select the range of data you want to use for the pivot table
+(![Open the data in the Sheet!](Photo_2.png)
 > NOTE: The data in the set must be accurately represented in terms of datatypes, and values and it is recommended that a data quality check be performed beforehand. 
 
 ***
