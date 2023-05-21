@@ -52,6 +52,6 @@ Editing data using Pivot table editor <br/>
 ![Open the data in the Sheet!](https://github.com/RohanMallikarjun/Datavault/blob/RohanMallikarjun-ImagesPatch/Photo_8.png)
 ***
 
-References
+## References
 
 Please view the official documentation [here](https://support.google.com/docs/answer/1272900?hl=en&co=GENIE.Platform%3DDesktop).
