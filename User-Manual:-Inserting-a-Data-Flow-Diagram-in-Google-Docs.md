@@ -1,4 +1,8 @@
+*** 
 
+**_Disclaimer: This document was created strictly as an exercise example. I do not claim that the information provided in this document corresponds to the current official version of Google Sheets. I do not have any affiliation with Google._**
+
+***
 This user manual provides step-by-step instructions on how to insert a data flow diagram (DFD) in Google Docs. Follow the outlined steps below to add a DFD to your document.
 Prerequisites
 
